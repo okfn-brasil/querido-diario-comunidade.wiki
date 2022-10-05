@@ -1,1 +1,2 @@
-Welcome to the querido-diario-comunidade wiki!
+Esta é a wiki do Querido Diário!
+
