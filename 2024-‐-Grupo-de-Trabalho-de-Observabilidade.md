@@ -1,16 +1,27 @@
 - **Data de início**: 27/02/2024
 - **Data de encerramento**: _em andamento_
-- **Canais de comunicação**:
+- **Canais de interação**:
   - [Discord](https://go.ok.org.br/discord) - Dúvidas e reuniões
-  
+  - [Quadro de tarefas](https://github.com/orgs/okfn-brasil/projects/31/views/1) - Acompanhamento do desenvolvimento
+
+## Descrição
+
+(_a complementar_)
+
+## Formato
+
+(_a complementar_)
+
+## Referências
+
+(_a complementar_)
 
 ## Atas
 
-
 <details>
-  <summary>27/02/2024</summary>
+  <summary>Próxima reunião: 27/02/2024</summary>
 
-### Ata - GT de observabilidade - 27/02/2024
+### GT de Observabilidade - 27/02/2024
 
 Presentes:
  - p1 
