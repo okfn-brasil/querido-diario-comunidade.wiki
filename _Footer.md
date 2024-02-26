@@ -1,0 +1,1 @@
+**Querido Diário** | [Site](https://queridodiario.ok.org.br/) • [Docs](https://docs.queridodiario.ok.org.br/pt-br/latest/********) • [Como contribuir](https://reactnative.dev) • [Discord](https://go.ok.org.br/discord)
