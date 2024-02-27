@@ -39,33 +39,93 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
 ## Atas
 
 <details>
-  <summary>Próxima reunião: 27/02/2024</summary>
+  <summary>Próxima reunião: 05/03/2024</summary>
 
-### GT de Observabilidade - 27/02/2024
+### GT de Observabilidade - 05/03/2024
 
 Presentes:
- - p1 
- - p2
- - p3
- - p4
+ - P1 
+ - P2
+ - P3
+ - P4
 
 Pauta:
- - Descrição das atividades do GT (30-40 min)
- - Onboarding da API do QD (20-30 min)
+ - Onboarding da API (60 min)
+
+#### Links
+
+ - [L1](https://exemplo1.ok.org.br)
+ - [L2](https://exemplo2.ok.org.br)
 
 #### Tópicos
 
-##### Tópico 1
-
-Registro.
-
-##### Tópico 2
+##### Onboarding da API
 
 Registro.
 
 #### Decisões
 
- - d1
- - d2
- - d2
+ - D1
+ - D2
+ - D3
+
+</details>
+
+
+<details>
+  <summary>27/02/2024</summary>
+
+### GT de observabilidade - 27/02/2024
+
+Presentes:
+ - Giulio Carvalho
+ - Juliana Trevine
+ - José Guilherme Vanz 
+ - Ana Paula Gonzaga
+ - Clarissa
+ - Rebeca Almeida
+ - Gyl Monteiro
+ - Paulo Nascimento
+ - Tiago Henrique
+ - Luisa Coelho
+ - Hylan Silva
+ - Rafael Oliveira
+ - Laura Spoladore
+
+Pauta:
+ - Descrição das atividades do GT (30-40 min)
+ - Onboarding da API do QD (20-30 min)
+
+#### Links:
+- [Wiki com a documentação do GT](https://github.com/okfn-brasil/querido-diario-comunidade/wiki/2024-%E2%80%90-Grupo-de-Trabalho-de-Observabilidade)
+- [Documentação do QD](https://docs.queridodiario.ok.org.br/pt-br/latest/entendendo/arquitetura.html)
+- [Documentação da API](https://github.com/okfn-brasil/querido-diario-api)
+
+#### Tópicos
+
+
+##### Descrição das atividades do GT
+
+- Grupo de trabalho direcionado com escopo definido para garantir trabalho contínuo e organizar melhor as participações
+- Dinâmica a ser definida dependendo dos perfis dos contribuidores
+- O QD está expandindo, por isso a necessidade de preparar o terreno em termos de infraestrutura e monitoramento
+- A expectativa é terminar antes do São João ou no final de Julho
+- O calendário estará disponível no Discord ou no [calendário de atividades da comunidade](https://go.ok.org.br/agenda-comunidade)
+- Comunicação assíncrona no Discord a ser decidida:
+    - Criar um canal efêmero que será arquivado depois ou
+    - comunicar no canal `#qd-backend`.
+- O Giulio reforçou a necessidade de transparência dos contribuidores em relação a disponibilidade
+- O Discord tem salas pra uso livre, mesmo fora do horário "oficial" do GT. Podemos combinar chamadas "sob demanda" para endereçar questões específicas ou resolver dúvidas.
+- Menor nível de dependências possível: se pudermos não usar o Prometheus, seria melhor
+- Vamos partir da API como POC (prova de conceito) e a partir daí passar para outras etapas
+- Para a próxima reunião: leitura da [documentação do QD](https://docs.queridodiario.ok.org.br/pt-br/latest/entendendo/arquitetura.html)
+
+##### Onboarding da API do QD
+
+Não rolou. Giulio perdeu a aposta. Vai ficar pra terça que vem.
+
+#### Decisões
+
+ - Vamos criar um canal de comunicação no Discord (que será arquivado ao fim do GT): `#qd-gt-observabilidade`
+
 </details>
