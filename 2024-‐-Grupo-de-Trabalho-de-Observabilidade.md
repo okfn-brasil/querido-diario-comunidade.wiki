@@ -33,7 +33,8 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
 
 ## Referências
 
-(_a complementar_)
+* Grafana
+  * [Começando com o Grafana (inglês)](https://grafana.com/go/webinar/getting-started-with-grafana-dashboard-design/?pg=webinar-building-advanced-grafana-dashboards&plcmt=body-txt): um conteúdo introdutório sobre como desenhar dashboards no Grafana e seguir melhores práticas.
 
 ## Atas
 
