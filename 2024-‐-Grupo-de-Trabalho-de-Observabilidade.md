@@ -36,6 +36,12 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
 * Grafana
   * [Começando com o Grafana (inglês)](https://grafana.com/go/webinar/getting-started-with-grafana-dashboard-design/?pg=webinar-building-advanced-grafana-dashboards&plcmt=body-txt): um conteúdo introdutório sobre como desenhar dashboards no Grafana e seguir melhores práticas.
 
+* FastApi
+  * [FastApi do Zero! (livro online)](https://fastapidozero.dunossauro.com/): Curso com o objetivo de facilitar o aprendizado e desenvolvimento de APIs usando o FastAPI.
+
+* Observabilidade
+  * [Observabilidade de APIs na prática (video)](https://www.youtube.com/watch?v=bSU_O9JAibs&ab_channel=FullCycle): Master class com Elton Mineto sobre observabilidade de apis.
+ 
 ## Atas
 
 <details>
