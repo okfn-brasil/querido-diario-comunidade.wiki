@@ -45,9 +45,9 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
 ## Atas
 
 <details>
-  <summary>Próxima reunião: 05/03/2024</summary>
+  <summary>Próxima reunião: 12/03/2024</summary>
 
-### GT de Observabilidade - 05/03/2024
+### GT de Observabilidade - 12/03/2024
 
 Presentes:
  - P1 
@@ -56,7 +56,7 @@ Presentes:
  - P4
 
 Pauta:
- - Onboarding da API (60 min)
+ - Apresentação com projeto de exemplo de FastAPI + OTel + Prom + Grafana (60 min) [Giulio]
 
 #### Links
 
@@ -65,7 +65,7 @@ Pauta:
 
 #### Tópicos
 
-##### Onboarding da API
+##### Apresentação com projeto de exemplo de FastAPI + OTel + Prom + Grafana
 
 Registro.
 
@@ -77,6 +77,65 @@ Registro.
 
 </details>
 
+<details>
+  <summary>05/03/2024</summary>
+
+### GT de Observabilidade - 05/03/2024
+
+Presentes:
+ - Giulio Carvalho
+ - Rebeca Almeida 
+ - Juliana Trevine
+ - Carine
+ - Ester
+ - Gyl Monteiro
+ - Hylan Silva
+ - Lidy Monteiro
+ - Paulo Nascimento
+ - Raissa Oliveira
+ - Jeferson Alves
+ - Tuzin
+
+Pauta:
+ - Configuração de ambiente e apresentação da base de código da API (60 min) [Giulio]
+
+#### Links
+
+ - [Repositório da API](https://github.com/okfn-brasil/querido-diario-api)
+
+#### Tópicos
+
+##### Configuração de ambiente e apresentação da base de código da API
+
+
+- Resumo: 
+    1. Retomou [documentação de arquitetura](https://docs.queridodiario.ok.org.br/pt-br/latest/entendendo/arquitetura.html) do QD para localizar a API na arquitetura; 
+    2. Mostrou a [documentação da API](https://queridodiario.ok.org.br/api/docs) e seus endpoints
+        - Dúvida: pq tem endpoint sobre CNPJs?
+            - O site [Querido Diário: Tecnologias na Educação](https://queridodiario.ok.org.br/educacao) que, ao buscar, cruza com os excertos identificando CNPJs (reconhecimento de entidades) para facilitar apuração e investigação.
+    3. Mostrou Makefile do repositório da API e contextualizou a configuração do ambiente
+        - Não estamos focando em ambientes de desenvolvimento que não sejam Linux, mas quem quiser se aventurar, pode tentar, só não vamos conseguir apoiar nas dúvidas e problemas encontrados
+        - Hoje, para configurar o ambiente de desenvolvimento da API está sendo melhor levantar o ambiente do [processamento de dados](https://github.com/okfn-brasil/querido-diario-data-processing/) primeiro e executar o contêiner da API dentro do pod criado pelo data-processing
+            - Para isso, está sendo necessário modificar os dois Makefiles (api e data-processing). No data-processing, adicionar a porta 8080 no `create-pod` e execute `make build` e `make setup`. Na api, modificar o `POD_NAME` para o mesmo usado no data-processing e executar `make build` e `make rerun`
+        - Para que o índice `querido-diario` seja populado pelo data-processing, também é necessário que arquivos existam para ser processados. Esses arquivos podem ser colocados usando o [repositório de raspadores](https://github.com/okfn-brasil/querido-diario)
+            - Para isso, crie um arquivo `.env` em `data_collection` com as variáveis de ambiente abaixo:
+                - ```
+                  FILES_STORE=s3://queridodiariobucket/
+                  AWS_ACCESS_KEY_ID=minio-access-key
+                  AWS_SECRET_ACCESS_KEY=minio-secret-key
+                  AWS_ENDPOINT_URL=http://localhost:9000
+                  AWS_REGION_NAME=us-east-1
+                  QUERIDODIARIO_DATABASE_URL=postgresql://queridodiario:queridodiario@localhost:5432/queridodiariodb
+                  ```
+            - Então, execute um raspador qualquer como `am_manaus` (dica: use filtros de data para limitar o número de arquivos baixados)
+            - Por fim, execute `make run` no data-processing e os arquivos serão processados, disponibilizados no motor de busca e assim estarão disponíveis na API
+                - Atualmente o `make run` está dando problema com a biblioteca `slugify` que será corrigido até a próxima semana
+
+#### Decisões
+
+ - Corrigir problema com a biblioteca `slugify` no data-processing até a próxima semana
+
+</details>
 
 <details>
   <summary>27/02/2024</summary>
@@ -108,7 +167,6 @@ Pauta:
 - [Documentação da API](https://github.com/okfn-brasil/querido-diario-api)
 
 #### Tópicos
-
 
 ##### Descrição das atividades do GT
 
