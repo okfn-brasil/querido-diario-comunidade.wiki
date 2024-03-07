@@ -129,11 +129,10 @@ Pauta:
                   ```
             - Então, execute um raspador qualquer como `am_manaus` (dica: use filtros de data para limitar o número de arquivos baixados)
             - Por fim, execute `make run` no data-processing e os arquivos serão processados, disponibilizados no motor de busca e assim estarão disponíveis na API
-                - Atualmente o `make run` está dando problema com a biblioteca `slugify` que será corrigido até a próxima semana
 
 #### Decisões
 
- - Corrigir problema com a biblioteca `slugify` no data-processing até a próxima semana
+ - Sem decisões
 
 </details>
 
