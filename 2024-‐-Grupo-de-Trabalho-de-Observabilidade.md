@@ -129,7 +129,17 @@ Pauta:
                   ```
             - Então, execute um raspador qualquer como `am_manaus` (dica: use filtros de data para limitar o número de arquivos baixados)
             - Por fim, execute `make run` no data-processing e os arquivos serão processados, disponibilizados no motor de busca e assim estarão disponíveis na API
-
+    4. Explicou a base de código da API
+        - A base de código é organizada principalmente por:
+            - Aplicação - `main`, `api`
+            - Configuração - `config`
+            - Serviços - `gazettes`, `companies`, `themed_excerpts`, etc.
+            - Recursos - `index`, `database`
+        - Começando do `main` é possível entender como a aplicação é configurada e executada
+        - `api` contém os endpoints da API e seus modelos de entrada e saída
+            - Cada função de endpoint foca mais nas declarações de entrada e saída e casos de fronteira. O corpo da funcionalidade principal fica mais para o serviço utilizado
+        - Um bom exemplo para entender como os serviços estão estruturados é o `gazettes` para fornecer resultados a partir de buscas no índice principal de conteúdo de diários oficiais
+        
 #### Decisões
 
  - Sem decisões
