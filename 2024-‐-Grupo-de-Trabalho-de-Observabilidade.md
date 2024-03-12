@@ -46,9 +46,9 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
 ## Atas
 
 <details>
-  <summary>Próxima reunião: 12/03/2024</summary>
+  <summary>Próxima reunião: 26/03/2024</summary>
 
-### GT de Observabilidade - 12/03/2024
+### GT de Observabilidade - 26/03/2024
 
 Presentes:
  - P1 
@@ -57,7 +57,7 @@ Presentes:
  - P4
 
 Pauta:
- - Apresentação com projeto de exemplo de FastAPI + OTel + Prom + Grafana (60 min) [Giulio]
+ - Pauta (X min) [Quem conduz]
 
 #### Links
 
@@ -66,7 +66,7 @@ Pauta:
 
 #### Tópicos
 
-##### Apresentação com projeto de exemplo de FastAPI + OTel + Prom + Grafana
+##### Pauta
 
 Registro.
 
@@ -75,6 +75,45 @@ Registro.
  - D1
  - D2
  - D3
+
+</details>
+
+<details>
+  <summary>12/03/2024</summary>
+
+### GT de Observabilidade - 12/03/2024
+
+Presentes:
+ - Giulio 
+ - Hylan Silva
+ - Julia Trevine
+ - Paulo Nascimento
+ - Luísa
+ - Jeferson Alves
+ - Guilherme Vanz
+ - Rebeca Almeida
+ - Luiz
+ - Luizinho Galicioli
+ - Cesar Calafrioli
+
+Pauta:
+ - Apresentação com projeto de exemplo de FastAPI + OTel + Prom + Grafana (60 min) [Giulio]
+
+#### Links
+
+ - [Projeto de exemplo usado](https://github.com/blueswen/fastapi-observability)
+ - [Live de Python #261 - Introdução à Observabilidade](https://github.com/dunossauro/live-de-python/tree/main/codigo/Live261/)
+
+#### Tópicos
+
+##### Apresentação com projeto de exemplo de FastAPI + OTel + Prom + Grafana
+
+Link da gravação
+
+#### Decisões
+
+ - Giulio vai criar thread para definirmos as próximas tarefas e começarmos a nos organizar
+ - Giulio vai colocar o desenho de requisitos inicial de métricas, rastreamento e logs na wiki
 
 </details>
 
