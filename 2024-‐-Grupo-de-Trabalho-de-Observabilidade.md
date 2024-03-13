@@ -103,13 +103,12 @@ Pauta:
 
  - [Projeto de exemplo usado](https://github.com/blueswen/fastapi-observability)
  - [Live de Python #261 - Introdução à Observabilidade](https://github.com/dunossauro/live-de-python/tree/main/codigo/Live261/)
- - [Vídeo da Reunião do dia 12/03/2024](https://drive.google.com/file/d/1vbTkLu_It1grchpJ2NN19JmFhFs2SzXn/view?usp=sharing)
 
 #### Tópicos
 
 ##### Apresentação com projeto de exemplo de FastAPI + OTel + Prom + Grafana
 
-Link da gravação
+[Link da gravação](https://drive.google.com/file/d/1vbTkLu_It1grchpJ2NN19JmFhFs2SzXn/view?usp=sharing)
 
 #### Decisões
 
