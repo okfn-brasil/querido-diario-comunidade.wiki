@@ -19,6 +19,18 @@ O desenvolvimento da atividade tem como metas:
 3. Cobrir monitoramento da API e do processamento de dados;
 4. Cobrir outras etapas da arquitetura como: backend, raspadores e frontend.
 
+### Requisitos mínimos
+
+**API**
+
+Rastreamento por endpoints, capturando especialmente requisições a bancos. Logs da aplicação nível INFO+.
+
+Métricas:
+- N de requisições recebidas total
+- N de requisições por endpoint
+- Tamanho da resposta
+- Tempo de resposta
+
 ## Formato
 
 O GT ocorre principalmente de forma assíncrona, por meio dos canais de interação listados acima. Porém, videochamadas também acontecem para onboarding e sincronização.
