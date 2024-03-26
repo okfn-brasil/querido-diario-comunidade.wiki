@@ -58,9 +58,9 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
 ## Atas
 
 <details>
-  <summary>Próxima reunião: 26/03/2024</summary>
+  <summary>Próxima reunião: 02/04/2024</summary>
 
-### GT de Observabilidade - 26/03/2024
+### GT de Observabilidade - 02/04/2024
 
 Presentes:
  - P1 
@@ -69,7 +69,7 @@ Presentes:
  - P4
 
 Pauta:
- - Pauta (X min) [Quem conduz]
+ - Pontapé inicial da issue #69 da API (120 min) [Quem conduz]
 
 #### Links
 
@@ -78,7 +78,7 @@ Pauta:
 
 #### Tópicos
 
-##### Pauta
+##### Pontapé inicial da issue #69 da API
 
 Registro.
 
@@ -87,6 +87,42 @@ Registro.
  - D1
  - D2
  - D3
+
+</details>
+
+<details>
+  <summary>26/03/2024</summary>
+
+### GT de Observabilidade - 26/03/2024
+
+Presentes:
+ - Giulio
+ - Luísa
+ - Juliana
+ - Paulo Nascimento
+ - Hylan Silva
+
+Pauta:
+ - Sincronização e organização de tarefas (60 min) [Giulio]
+
+#### Links
+
+ - [Issue de monitoramento de logs da API](https://github.com/okfn-brasil/querido-diario-api/issues/69)
+
+#### Tópicos
+
+##### Sincronização e organização de tarefas
+
+- Foi apresentada a issue [#69](https://github.com/okfn-brasil/querido-diario-api/issues/69) da API.
+- Foram discutidas possíveis dinâmicas para endereçar a issue. Como é uma issue inicial e estruturante, idealmente faremos tudo muito mais colaborativamente e com mais momentos síncronos para nivelar
+    - Podemos marcar chamadas para que uma pessoa esteja liderando e desenvolvendo enquanto vai explicando o raciocínio e ouvindo contribuições e dúvidas das outras
+    - Podemos fazer dojo onde uma pessoa está como piloto compartilhando a tela e escrevendo o código, porém o desenvolvimento é ditado por todas as outras pessoas na chamada, que são co-piloto
+- Há poucas pessoas nessa reunião e na última. Talvez tenhamos problemas com falta de pessoas para liderar as tarefas
+- Vamos marcar um pontapé inicial nessa tarefa para a próxima terça, iniciando mais tarde para ver se mais pessoas aparecem
+
+#### Decisões
+
+ - Faremos uma chamada de pontapé inicial na próxima terça (02/04), 19h-21h (horário de Brasília)
 
 </details>
 
