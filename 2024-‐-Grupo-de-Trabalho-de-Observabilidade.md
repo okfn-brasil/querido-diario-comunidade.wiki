@@ -59,9 +59,9 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
 ## Atas
 
 <details>
-  <summary>Próxima reunião: 02/04/2024</summary>
+  <summary>Próxima reunião: 09/04/2024</summary>
 
-### GT de Observabilidade - 02/04/2024
+### GT de Observabilidade - 09/04/2024
 
 Presentes:
  - P1 
@@ -70,7 +70,7 @@ Presentes:
  - P4
 
 Pauta:
- - Pontapé inicial da issue #69 da API (120 min) [Quem conduz]
+ - Sincronização (60 min) [Giulio]
 
 #### Links
 
@@ -79,7 +79,7 @@ Pauta:
 
 #### Tópicos
 
-##### Pontapé inicial da issue #69 da API
+##### Sincronização
 
 Registro.
 
@@ -88,6 +88,52 @@ Registro.
  - D1
  - D2
  - D3
+
+</details>
+
+<details>
+  <summary>02/04/2024</summary>
+
+### GT de Observabilidade - 02/04/2024
+
+Presentes:
+ - Giulio
+ - Juliana
+ - Luísa Coelho
+ - Paulo Nascimento
+ - 
+
+Pauta:
+ - Dúvidas iniciais: Iremos usar Open Telemetry Collector para armazenar as métricas;
+ - Dúvidas iniciais: O podman que acessa cada um dos Dockerfiles e permite a entrada nas portas;
+ - Repositório: https://github.com/okfn-brasil/querido-diario-api
+ - Pontapé inicial da issue #69 da API (120 min) [Giulio]
+
+#### Links
+
+
+ - https://opentelemetry.io/docs/languages/python/automatic/logs-example/
+ - https://opentelemetry.io/docs/collector/installation/
+ - https://opentelemetry.io/docs/collector/configuration/
+ - https://opentelemetry.io/docs/languages/python/getting-started/
+ - https://docs.python.org/3/library/logging.html
+
+#### Tópicos
+
+##### Pontapé inicial da issue #69 da API
+
+[Gravação]()
+
+- *Paulo irá colocar timestamps aqui a medida que for assistindo a gravação*
+
+
+#### Decisões
+
+ - Giulio sobe código para a branch `dev` para que outras pessoas possam continuar a partir dali
+ - Próximo passo é fazer com que os logs que estão sendo exportados para o console pelo opentelemetry sejam exportados para o otel-collector (importante que possamos verificar que de fato estão sendo exportados para o otel-collector, então, também documentar como fazer isso)
+ - Também é necessário verificar se os logs de nível INFO não estão aparecendo nos exports do otel por conta de configuração de logs do otel ou do python
+ - Quaisquer avanços (ou dúvidas) por qualquer pessoa será relatado na thread "[API] Desenvolvimento inicial da infra de logs" do canal `#qd-observabilidade`
+ - Na próxima sincronização vamos conferir se já temos o otel-collector recebendo os dados exportados
 
 </details>
 
