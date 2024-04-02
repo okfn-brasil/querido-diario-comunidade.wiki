@@ -52,7 +52,8 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
   * [FastApi do Zero! (livro online)](https://fastapidozero.dunossauro.com/): Curso com o objetivo de facilitar o aprendizado e desenvolvimento de APIs usando o FastAPI.
 
 * Observabilidade
-  * [Live de Python: Introdução à Observabilidade](https://www.youtube.com/live/9mifCIFhtIQ?si=zAx82X9d2p9Rd2TS): Uma introdução abrangente sobre os conceitos de observabilidade.
+  * [Playlist "Observabilidade com OpenTelemetry e Python"](https://www.youtube.com/playlist?list=PLOQgLBuj2-3IL2SzHv1CHaBBHJEvHZE0m)
+     * [Live de Python: Introdução à Observabilidade](https://www.youtube.com/live/9mifCIFhtIQ?si=zAx82X9d2p9Rd2TS): Uma introdução abrangente sobre os conceitos de observabilidade.
   * [Observabilidade de APIs na prática (video)](https://www.youtube.com/watch?v=bSU_O9JAibs&ab_channel=FullCycle): Master class com Elton Mineto sobre observabilidade de apis.
  
 ## Atas
