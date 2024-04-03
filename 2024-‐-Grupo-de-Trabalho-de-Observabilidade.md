@@ -1,4 +1,4 @@
-W- **Data de início**: 27/02/2024
+- **Data de início**: 27/02/2024
 - **Data de encerramento**: _Em andamento_
 - **Canais de interação**:
   - [Discord](https://go.ok.org.br/discord) - Trocas, dúvidas e reuniões
