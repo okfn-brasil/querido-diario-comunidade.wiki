@@ -122,7 +122,7 @@ Pauta:
 
 ##### Pontapé inicial da issue #69 da API
 
-[Gravação]()
+[Gravação](https://drive.google.com/file/d/1eHbaDlXhE77VTbQBx4p-1h9THmAdWaW-/view?usp=drive_link)
 
 - *Paulo irá colocar timestamps aqui a medida que for assistindo a gravação*
 
