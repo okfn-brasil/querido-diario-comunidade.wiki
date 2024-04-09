@@ -59,9 +59,9 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
 ## Atas
 
 <details>
-  <summary>Próxima reunião: 09/04/2024</summary>
+  <summary>Próxima reunião: 23/04/2024</summary>
 
-### GT de Observabilidade - 09/04/2024
+### GT de Observabilidade - 23/04/2024
 
 Presentes:
  - P1 
@@ -88,6 +88,35 @@ Registro.
  - D1
  - D2
  - D3
+
+</details>
+
+<details>
+  <summary>09/04/2024</summary>
+
+### GT de Observabilidade - 09/04/2024
+
+Presentes:
+ - Giulio 
+ - Rebeca
+
+Pauta:
+ - Sincronização (60 min) [Giulio]
+
+#### Links
+
+ - 
+
+#### Tópicos
+
+##### Sincronização
+
+[PR](https://github.com/okfn-brasil/querido-diario-api/pull/70) foi aberto para configuração do OTel Collector.
+
+
+#### Decisões
+
+ - Continuaremos a implementação assincronamente. Próxima reunião daqui a 15 dias
 
 </details>
 
