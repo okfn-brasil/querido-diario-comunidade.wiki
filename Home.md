@@ -3,19 +3,21 @@
   </a>
 </div>
 
-## Wiki
+# Comunidade
 
-Nesta wiki você encontra a documentação de algumas atividades de comunidade que estão sendo realizadas no momento e outras que já foram realizadas.
+Nesta wiki você encontra a documentação de algumas atividades de comunidade que estão sendo realizadas no momento (e outras que já foram realizadas). Se familiarize com os objetivos da cada uma e veja se seu perfil se encaixa em alguma etapa.
 
-Quer saber quais são todas as atividades que estão acontecendo agora na comunidade da OKBR? Veja a [agenda da comunidade :calendar: ](https://go.ok.org.br/agenda-comunidade)!
+Não se preocupe, a comunidade é muito receptiva, e há tarefas das atividades não exigem conhecimento de programação, então, entre em contato pelos meios de comunicação da atividade (geralmente o [Discord](https://go.ok.org.br/discord)) e se apresente! 
 
-### Atividades correntes
+E se quiser sempre acompanhar as atividades que estão acontecendo na comunidade da OKBR, veja a [agenda da comunidade :calendar: ](https://go.ok.org.br/agenda-comunidade)!
+
+## Atividades correntes
 
 - **[Grupo de Trabalho de Observabilidade](2024-‐-Grupo-de-Trabalho-de-Observabilidade)**
 
     Atividade com o objetivo de construir a pilha de observabilidade do QD focada em métricas, rastreamento e logs utilizando apenas tecnologias de código aberto.
 
-### Atividades anteriores
+## Atividades anteriores
 
 - **[2023](2023)**
 
