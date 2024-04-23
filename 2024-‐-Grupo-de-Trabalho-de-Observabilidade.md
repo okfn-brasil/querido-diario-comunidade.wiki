@@ -59,9 +59,9 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
 ## Atas
 
 <details>
-  <summary>Próxima reunião: 23/04/2024</summary>
+  <summary>Próxima reunião: 07/05/2024</summary>
 
-### GT de Observabilidade - 23/04/2024
+### GT de Observabilidade - 07/05/2024
 
 Presentes:
  - P1 
@@ -88,6 +88,36 @@ Registro.
  - D1
  - D2
  - D3
+
+</details>
+
+<details>
+  <summary>23/04/2024</summary>
+
+### GT de Observabilidade - 23/04/2024
+
+Presentes:
+ - Giulio
+ - Paulo Nascimento
+ - Luísa Coelho
+
+Pauta:
+ - Sincronização (60 min) [Giulio]
+
+#### Links
+
+ - [L1](https://exemplo1.ok.org.br)
+ - [L2](https://exemplo2.ok.org.br)
+
+#### Tópicos
+
+##### Sincronização
+
+Continuamos o [PR da configuração do OTel Collector para logs](https://github.com/okfn-brasil/querido-diario-api/pull/70). Resolvemos o problema de configuração dos logs e métricas, agora falta resolver o problema do nível de log.
+
+#### Decisões
+
+ - Quem conseguir resolver o problema do nível de log vai avisar no canal
 
 </details>
 
