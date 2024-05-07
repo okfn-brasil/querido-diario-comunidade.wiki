@@ -59,9 +59,9 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
 ## Atas
 
 <details>
-  <summary>Próxima reunião: 07/05/2024</summary>
+  <summary>Próxima reunião: 21/05/2024</summary>
 
-### GT de Observabilidade - 07/05/2024
+### GT de Observabilidade - 21/05/2024
 
 Presentes:
  - P1 
@@ -88,6 +88,40 @@ Registro.
  - D1
  - D2
  - D3
+
+</details>
+
+<details>
+  <summary>07/05/2024</summary>
+
+### GT de Observabilidade - 07/05/2024
+
+Presentes:
+ - Giulio
+ - Juliana
+ - Rebeca
+
+Pauta:
+ - Sincronização (60 min) [Giulio]
+
+#### Links
+
+ - [Instalando container Loki](https://grafana.com/docs/loki/latest/setup/install/docker/)
+ - [Conectando OTel Collector -> Loki](https://grafana.com/docs/loki/latest/send-data/otel/)
+ - [Conectando Loki -> Grafana](https://grafana.com/docs/grafana/latest/datasources/loki/#configure-the-datasource-with-provisioning)
+
+#### Tópicos
+
+##### Sincronização
+
+[PR #70](https://github.com/okfn-brasil/querido-diario-api/pull/70) foi mesclado na branch `dev`. Não foi feito rebase pois será feito ao final da infra de logs.
+
+Próximo desafio: configurar Loki e Grafana.
+
+#### Decisões
+
+ - [PR #71](https://github.com/okfn-brasil/querido-diario-api/pull/71) foi aberto para configuração inicial do Loki e Grafana 
+ - Próximo passo é configurar novos logs por endpoint, uso de autenticação, variáveis de ambiente e documentação
 
 </details>
 
