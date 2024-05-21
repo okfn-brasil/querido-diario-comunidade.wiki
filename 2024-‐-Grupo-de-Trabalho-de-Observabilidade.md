@@ -59,9 +59,9 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
 ## Atas
 
 <details>
-  <summary>Próxima reunião: 04/05/2024</summary>
+  <summary>Próxima reunião: 04/06/2024</summary>
 
-### GT de Observabilidade - 04/05/2024
+### GT de Observabilidade - 04/06/2024
 
 Presentes:
  - P1 
