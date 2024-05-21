@@ -59,9 +59,9 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
 ## Atas
 
 <details>
-  <summary>Próxima reunião: 21/05/2024</summary>
+  <summary>Próxima reunião: 04/05/2024</summary>
 
-### GT de Observabilidade - 21/05/2024
+### GT de Observabilidade - 04/05/2024
 
 Presentes:
  - P1 
@@ -88,6 +88,26 @@ Registro.
  - D1
  - D2
  - D3
+
+</details>
+
+<details>
+  <summary>21/05/2024</summary>
+
+### GT de Observabilidade - 21/05/2024
+
+Presentes:
+ - Giulio Carvalho
+ - Rebeca Almeida
+
+Pauta:
+ - Sincronização (60 min) [Giulio]
+
+#### Tópicos
+
+##### Sincronização
+
+Continuação do [PR](https://github.com/okfn-brasil/querido-diario-api/pull/71).
 
 </details>
 
