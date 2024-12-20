@@ -1,5 +1,5 @@
 - **Data de início**: 27/02/2024
-- **Data de encerramento**: _Em andamento_
+- **Data de encerramento**: 20/12/2024
 - **Canais de interação**:
   - [Discord](https://go.ok.org.br/discord) - Trocas, dúvidas e reuniões
   - [Quadro de tarefas](https://github.com/orgs/okfn-brasil/projects/31/views/1) - Acompanhamento de issues e PRs
@@ -57,40 +57,6 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
   * [Observabilidade de APIs na prática (video)](https://www.youtube.com/watch?v=bSU_O9JAibs&ab_channel=FullCycle): Master class com Elton Mineto sobre observabilidade de apis.
  
 ## Atas
-
-<details>
-  <summary>Próxima reunião: 18/06/2024</summary>
-
-### GT de Observabilidade - 18/06/2024
-
-Presentes:
- - P1 
- - P2
- - P3
- - P4
-
-Pauta:
- - Sincronização (60 min) [Giulio]
-
-#### Links
-
- - [L1](https://exemplo1.ok.org.br)
- - [L2](https://exemplo2.ok.org.br)
-
-#### Tópicos
-
-##### Sincronização
-
-Registro.
-
-#### Decisões
-
- - D1
- - D2
- - D3
-
-</details>
-
 
 <details>
   <summary>04/06/2024</summary>
