@@ -11,14 +11,17 @@ Não se preocupe, a comunidade é muito receptiva, e há tarefas das atividades 
 
 E se quiser sempre acompanhar as atividades que estão acontecendo na comunidade da OKBR, veja a [agenda da comunidade :calendar: ](https://go.ok.org.br/agenda-comunidade)!
 
+## Reuniões de mantenedoras
+
+- **[Atas de reunião](Reuniões-de-mantenedoras)**
+
 ## Atividades correntes
 
-- **[Grupo de Trabalho de Observabilidade](2024-‐-Grupo-de-Trabalho-de-Observabilidade)**
-
-    Atividade com o objetivo de construir a pilha de observabilidade do QD focada em métricas, rastreamento e logs utilizando apenas tecnologias de código aberto.
+- _Nenhuma atividade no momento_
 
 ## Atividades anteriores
 
+- **[2024](2024)**
 - **[2023](2023)**
 
 
