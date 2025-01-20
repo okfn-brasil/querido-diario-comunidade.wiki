@@ -5,6 +5,48 @@ Aqui ficarão as atas de reuniões entre mantenedoras do Querido Diário.
 ## Atas
 
 <details>
+  <summary>20/01/2025 - Alinhamentos pós trilhas de mantenedoras</summary>
+
+### Ata da reunião de mantenedoras - 20/01/2025
+
+Presentes:
+ - Giulio (@ogecece)
+ - Moisés (@moisesmsa)
+
+Pauta:
+ - Como desejamos nos organizar (60 min)
+
+#### Tópicos
+
+##### Como desejamos nos organizar
+
+Canais de comunicação
+
+ - Usar os canais públicos do QD como meio de comunicação principal entre pessoas mantenedoras. Caso algo precise ser endereçado em sigilo, usar o de moderação ou alguma conversa privada
+ - **Podemos pensar em transformar todos os canais de texto do QD em um único canal de fórum com as devidas tags (frontend, backend, raspadores, etc.). Opiniões?**
+ - Usar ao máximo o Github para discutir e tomar decisões. O Discord será principalmente um meio de interação rápida com a comunidade
+
+Liberdades e regrinhas da equipe para a equipe e para a comunidade
+
+ - **Rotina de planejamento do projeto de três em três meses. Opiniões?**
+     - Refinar prioridades para o próximo trimestre; endereçar novas ideias e discussões; revisar metas atingidas
+ - Toda pessoa mantenedora tem autonomia de realizar modificações no projeto se julgar necessário, sem precisar a aprovação de outras. Porém, se tivermos tempo de colaborar nas contribuições dos outros, o resultado geralmente será melhor. Então, podemos dar algum tempo para que outras pessoas engajem na contribuição de acordo com a urgência/prioridade
+     - Muito urgente: não precisa de engajamento
+     - Alguma urgência: 2 dias
+     - Sem urgência: 2 semanas
+ - Toda pessoa mantenedora seguirá o guia de contribuição e também o indicará para que pessoas contribuidoras o sigam (cada papel seguindo suas responsabilidades)
+ - Se algo é discutido no Discord ou no Github Discussions e se tornou uma decisão, qualquer pessoa mantenedora pode documentar aquela decisão, seja em issue, seja em alguma documentação do projeto
+ - Toda pessoa mantenedora preza pela documentação do projeto ([geral](https://docs.queridodiario.ok.org.br/), específica de repositório ou até mesmo o Discord e site do QD), mantendo ela sempre atualizada, seja por alguma novidade ou por algum débito já existente
+ - **Pessoas mantenedoras do QD devem ser destacadas para a comunidade por meio de destaque no Discord e arquivos MAINTAINERS.md nos repositórios. Opiniões?**
+ - **Os tópicos acima poderiam entrar no [Guia de Contribuição](https://docs.queridodiario.ok.org.br/pt-br/latest/contribuindo/guia-de-contribuicao.html#responsabilidades-de-uma-pessoa-mantenedora-do-querido-diario). Opiniões?**
+
+#### Decisões
+
+ - Os tópicos discutidos nesta reunião e na última serão endereçados assincronamente no canal quando ela acabar e então serão postos em prática a partir de Fevereiro
+
+</details>
+
+<details>
   <summary>18/12/2024 - Alinhamentos pós trilhas de mantenedoras</summary>
 
 ### Ata da reunião de mantenedoras - 18/12/2024
