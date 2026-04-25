@@ -35,7 +35,7 @@ Os arquivos `CONTRIBUTING.md` e `README.md` podem variar entre repositório conf
 
 ### README.md
 
-- Cabeçalho
+#### Cabeçalho
 
 ```md
 **Português (BR)** | [English (US)](/docs/README-en-US.md)
@@ -53,7 +53,8 @@ Os arquivos `CONTRIBUTING.md` e `README.md` podem variar entre repositório conf
   </a>
 </p>
 ```
-- Nome e descriçao do projeto
+
+#### Nome e descriçao do projeto
 ```md
 # <NOME_DO_PROJETO>
 
@@ -65,9 +66,11 @@ Conheça mais sobre as [tecnologias](https://queridodiario.ok.org.br/tecnologia)
 <mais informações necessárias>
 ```
 
-- Sumário
+#### Sumário
 
-- Como Contribuir
+"Table of contents" da página (com possíveis links diretos para os demais arquivos obrigatórios e outros opcionais).
+
+#### Como Contribuir
 ```md
 Agradecemos por considerar contribuir com o Querido Diário! :tada:
 
@@ -75,11 +78,13 @@ Você encontra como fazê-lo no [CONTRIBUTING.md](/CONTRIBUTING.md)!
 
 Além disso, consulte a [documentação do Querido Diário](https://docs.queridodiario.ok.org.br/pt-br/latest/) para te ajudar.
 ```
-- Suporte
+
+#### Suporte
 ```md
 Ingresse em nosso [canal de comunidade](https://go.ok.org.br/discord) para trocas sobre os projetos, dúvidas, pedidos de ajuda com contribuição e conversar sobre inovação cívica em geral.
 ```
-- Open Knowledge Brasil
+
+#### Open Knowledge Brasil
 ```md
 <p>
   <a href="https://bsky.app/profile/ok.org.br" target="_blank">
@@ -100,12 +105,14 @@ A [Open Knowledge Brasil](https://ok.org.br/) é uma organização da sociedade 
 
 Todo o trabalho produzido pela OKBR está disponível livremente.
 ```
-- Código de Conduta
+
+#### Código de Conduta
 ```md
 Nossos projetos contam com um Código de Conduta que deve ser respeitado por todas as pessoas que se envolvam com o projeto.
 Conheça nosso [Código de Conduta](/CODE_OF_CONDUCT.md)
 ```
-- Licença
+
+#### Licença
 ```md
 Código licenciado sob a [Licença MIT](/LICENSE.md).
 ```
@@ -113,5 +120,5 @@ Código licenciado sob a [Licença MIT](/LICENSE.md).
 ### CONTRIBUTING.md
 
 ```md
-
+...
 ```
