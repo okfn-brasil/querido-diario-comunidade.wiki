@@ -119,6 +119,161 @@ Código licenciado sob a [Licença MIT](/LICENSE.md).
 
 ### CONTRIBUTING.md
 
-```md
-...
+**Português (BR)** | [English (US)](/CONTRIBUTING-en-US.md)
+
+O Querido Diário possui um [Guia para Contribuição](https://docs.queridodiario.ok.org.br/pt-br/latest/contribuindo/guia-de-contribuicao.html#contribuindo) principal que é relevante para todos os seus repositórios. Este guia traz informações gerais sobre como interagir com o projeto, o código de conduta que você adere ao contribuir, a lista de repositórios do ecossistema e as primeiras ações que você pode tomar. Recomendamos sua leitura antes de continuar.
+
+Já leu? Então vamos às informações específicas deste repositório:
+
+<!-- Mantenha apenas as seções que se aplicam ao repositório -->
+- [Estrutura](#estrutura)
+- [Arquitetura](#arquitetura) <!-- para repositórios de API/backend/serviços -->
+- [Labels](#labels)
+- [Como escolher uma issue para fazer](#como-escolher-uma-issue-para-fazer)
+- [Como configurar o ambiente de desenvolvimento](#como-configurar-o-ambiente-de-desenvolvimento)
+  - [Em Linux](#em-linux)
+  - [Em Windows](#em-windows) <!-- incluir quando relevante -->
+- [Formatação automática de código](#formatação-automática-de-código)
+- [Testes](#testes)
+- [Mantendo](#mantendo)
+
+
+
+## Estrutura
+
+<!-- Use esta seção para repositórios com estrutura de arquivos/diretórios relevante para quem vai contribuir.
+     Omita em repositórios muito simples. -->
+
+Uma breve descrição da estrutura do repositório:
+
+| **Diretório** | **Descrição** |
+| ------------- | ------------- |
+| [`.github`](/.github) | Configurações do repositório para o GitHub |
+| [`docs`](/docs) | Arquivos de documentação do repositório |
+| [`src`](/src) | _[Descreva o diretório principal de código-fonte]_ |
+<!-- Adicione ou remova linhas conforme a estrutura real do repositório -->
+
+
+
+## Arquitetura
+
+<!-- Use esta seção para repositórios de API, raspadores, backend ou serviços com componentes interdependentes.
+     Omita em repositórios de ferramentas simples. -->
+
+Consulte o [ARCHITECTURE.md](/ARCHITECTURE.md) do projeto para entender a estrutura e os componentes desta aplicação.
+
+
+
+## Labels
+
+<!-- Descreva as labels usadas para organizar as issues, com link para a listagem.
+     Omita se o repositório não tiver uma taxonomia própria de labels. -->
+
+As *issues* são marcadas com etiquetas (*labels*) para classificá-las quanto ao tipo e destacar diferentes aspectos de interesse. Navegar pela seção de [labels](https://github.com/okfn-brasil/[nome-do-repositorio]/labels) facilita encontrar uma *issue* mais do perfil do que gostaria de fazer.
+
+
+
+## Como escolher uma issue para fazer
+
+<!-- Oriente quem vai contribuir sobre como navegar e escolher issues, especialmente se houver
+     diferentes tipos de tarefas com diferentes níveis de complexidade.
+     Omita se as orientações do guia geral forem suficientes. -->
+
+_[Descreva os tipos de tarefas disponíveis, suas complexidades e como encontrá-las. Indique quais labels identificam boas primeiras tarefas (`good first issue`) e tarefas mais avançadas.]_
+
+
+
+## Como configurar o ambiente de desenvolvimento
+
+<!-- Esta seção é obrigatória. O passo-a-passo abaixo é apenas um exemplo de estrutura —
+     adapte os passos, comandos e subseções conforme as necessidades reais do projeto.
+     Descreva brevemente as tecnologias principais antes dos passos. -->
+
+_[Nome do repositório]_ é desenvolvido em _[linguagem/framework principal]_. Você pode conferir _[link para documentação relevante]_ para conhecer mais. Com _[pré-requisito]_ em seu computador, siga o passo-a-passo:
+
+### Em Linux
+
+1. Faça um fork deste repositório e, com o terminal aberto em um diretório de preferência no seu computador, clone-o e acesse o novo diretório criado:
+
+```console
+git clone <repositorio_fork>
+cd [nome-do-repositorio]
 ```
+
+2. _[Próximo passo de configuração — ex: criar ambiente virtual, instalar dependências, configurar containers, etc.]_
+
+```console
+[comando]
+```
+
+<!-- Continue numerando os passos até o ambiente estar pronto -->
+
+N. Seu ambiente de desenvolvimento está pronto! 🎉
+
+> **Atenção:** Estas etapas precisam ser executadas apenas na primeira vez. Depois disso, _[instrução para uso recorrente — ex: basta ativar o ambiente virtual]_.
+
+### Em Windows
+
+<!-- Inclua esta subseção quando o projeto for usado ou desenvolvido em Windows.
+     Omita se o projeto for exclusivamente para Linux/WSL. -->
+
+#### Pelo terminal do Windows
+
+_[Instruções específicas para Windows, destacando diferenças em relação aos passos do Linux.]_
+
+#### Utilizando WSL
+
+_[Instrução para usar WSL e link para tutorial de instalação quando aplicável.]_
+
+
+
+## Formatação automática de código
+
+<!-- Descreva as ferramentas de formatação e lint usadas, como ativá-las e o que acontece na CI se o código
+     não estiver formatado. Omita se o repositório não tiver ferramentas de formatação configuradas. -->
+
+O projeto usa _[ferramenta — ex: Black, isort, ESLint]_ para formatar e verificar o estilo do código. A integração contínua (CI) falhará se seu código não estiver adequadamente formatado.
+
+Se você seguiu as orientações de configuração do ambiente, o `pre-commit` cuidará da formatação automaticamente a cada `commit`. Caso queira verificar ou aplicar a formatação manualmente:
+
+```console
+make format   # aplica a formatação em todos os arquivos
+make check    # apenas verifica sem aplicar
+```
+
+> **Observação:** `make` não é disponibilizado nativamente em Windows, sendo necessário instalá-lo separadamente.
+
+
+## Testes
+
+<!-- Descreva como executar os testes e verificar a cobertura.
+     Omita apenas em repositórios muito simples sem suíte de testes. -->
+
+Este projeto foi desenvolvido com foco em cobertura de testes. Não deveria haver mudanças sem testes correspondentes.
+
+Para executar os testes:
+
+```console
+make test
+```
+
+Para verificar a cobertura de código:
+
+```console
+make coverage
+```
+
+<!-- Adicione observações específicas sobre o ambiente de testes quando necessário,
+     como bancos de dados que precisam estar rodando, comandos para reinicialização, etc. -->
+
+
+
+## Mantendo
+
+As pessoas mantenedoras devem seguir as diretrizes do [Guia para Mantenedoras](https://docs.queridodiario.ok.org.br/pt-br/latest/contribuindo/guia-de-contribuicao.html#mantendo) do Querido Diário.
+
+<!-- Adicione aqui orientações específicas para mantenedoras deste repositório, como:
+     - Checklist de revisão de PRs
+     - Critérios de qualidade específicos
+     - Aspectos que vão além da checklist padrão
+     Omita o bloco abaixo se as diretrizes gerais forem suficientes. -->
