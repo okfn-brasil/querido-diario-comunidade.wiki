@@ -1,5 +1,13 @@
-Presentes:
+## Atas de Reuniões
+<details>
+<summary>2025-05-23</summary>
+
+**Presentes**
  - Diego, Rafael, Moisés, Gustavo Pessôa, Gabriela e Muriel
+
+***
+
+**Anotações**
 
 Todos fizeram uma breve apresentação de si.
 Gabriela e Muriel são alunos de Ciência da Computação no IME USP e terão o QD como foco do TCC.
@@ -18,6 +26,10 @@ Provavelmente vai ser necessário gerar uma "massa de dados" para popular os ban
 
 Sobre os trabalhos relacionados ao TCC, foi acordado que ele pode ser desenvolvido nos próprios repositórios dos projetos, não precisa ser num repositório à parte.
 
+***
+
+**Encaminhamentos**
+
 Como próximas tarefas, os presentes concordaram nos seguintes focos:
 
 - **Documentação**:
@@ -29,3 +41,4 @@ Como próximas tarefas, os presentes concordaram nos seguintes focos:
   - Definir padrão para criação/organização das issues relacionadas aos trabalhos do TCC
   - Iniciar o planejamento
 - **Migração CCSL / K8s** - Diego vai seguir com o processo para fazer o deploy do projeto na infraestrutura do CCSL/IME-USP.
+<detail>
