@@ -42,7 +42,7 @@ Como próximas tarefas, os presentes concordaram nos seguintes focos:
   - Definir padrão para criação/organização das issues relacionadas aos trabalhos do TCC
   - Iniciar o planejamento
 - **Migração CCSL / K8s** - Diego vai seguir com o processo para fazer o deploy do projeto na infraestrutura do CCSL/IME-USP.
-<detail>
+</detail>
 
 <details>
 <summary>2026-06-13</summary>
@@ -62,4 +62,4 @@ Como próximas tarefas, os presentes concordaram nos seguintes focos:
 - Assim que conseguir vai documentar o processo
 - Diego continuou trabalhando no processo de deploy do QD no Revoada (CCSL/IME-USP)
 
-<detail>
+</detail>
