@@ -1,6 +1,26 @@
 ## Atas de Reuniões
 
 <details>
+<summary>2026-06-13</summary>
+
+**Presentes**
+ - Diego, Haydée e Gustavo Pessôa
+
+***
+
+**Anotações**
+
+- Retomamos brevemente a conversa da reunião anterior.
+- Investigamos um pouco os casos de raspadores com problemas
+- Identificamos alguns casos como sendo "captcha da cloudflare"
+- Enviamos um "mini-relatório" de quais municipios parecem estar com problemas
+- Gustavo tentou entender e rodar os raspadores em sua máquina (ainda sem sucesso)
+- Assim que conseguir vai documentar o processo
+- Diego continuou trabalhando no processo de deploy do QD no Revoada (CCSL/IME-USP)
+
+</details>
+
+<details>
 <summary>2026-05-23</summary>
 
 **Presentes**
@@ -42,24 +62,4 @@ Como próximas tarefas, os presentes concordaram nos seguintes focos:
   - Definir padrão para criação/organização das issues relacionadas aos trabalhos do TCC
   - Iniciar o planejamento
 - **Migração CCSL / K8s** - Diego vai seguir com o processo para fazer o deploy do projeto na infraestrutura do CCSL/IME-USP.
-</details>
-
-<details>
-<summary>2026-06-13</summary>
-
-**Presentes**
- - Diego, Haydée e Gustavo Pessôa
-
-***
-
-**Anotações**
-
-- Retomamos brevemente a conversa da reunião anterior.
-- Investigamos um pouco os casos de raspadores com problemas
-- Identificamos alguns casos como sendo "captcha da cloudflare"
-- Enviamos um "mini-relatório" de quais municipios parecem estar com problemas
-- Gustavo tentou entender e rodar os raspadores em sua máquina (ainda sem sucesso)
-- Assim que conseguir vai documentar o processo
-- Diego continuou trabalhando no processo de deploy do QD no Revoada (CCSL/IME-USP)
-
 </details>
