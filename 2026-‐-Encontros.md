@@ -1,6 +1,53 @@
 ## Atas de Reuniões
 
 <details>
+<summary>2026-07-04</summary>
+
+**Presentes**: Muriel, Rafael Freire, Gustavo e Diego
+
+Diego:
+Informe sobre a apresentação que Diego e Haydée farão na https://2026.sudeste.python.org.br/
+
+Gustavo:
+Conseguiu rodar os raspadores localmente (para rondonópolis) mas ainda não conseguiu descobrir qual é o problema que está acontecendo.
+
+Rafael:
+Fez uma proposta de Architecture.md no querido-diario-comunidade.
+
+Muriel:
+Em Junho focaram mais em arquitetura, sem colocar muito a mão na massa no código do QD, coisa que pretendem fazer agora em Julho.
+
+Foi esclarecido que o repositório "querido-diario-deployment" contempla todos os componentes exceto os raspadores, que estão no seu próprio repositório e fluxo.
+
+Para o desenvolvimento do trabalho, no repositório "querido-diario" eles podem seguir no fluxo que já existe do repo, para os raspadores.
+
+Nos demais, se forem fazer mudanças arquiteturais que não sejam retro-compatíveis podem fazer numa branch à parte para o TCC e depois entendemos como migrar/unificar.
+
+Propota de TCC: https://gabriela-vic.github.io/proposta-tcc/
+
+Rafa: Apresentou a proposta de Architecture.md do projeto querido-diario-toolbox.
+
+Apresentou também uma proposta de prompt para gerar o Architecture.md
+
+Os presentes concordaram com a abordagem e que podemos seguir. Rafa subirá a proposta de prompt na Wiki também para referência.
+O grande desafio é nós, humanos, revisarmos a documentação gerada para ver se faz sentido.
+
+Gustavo: Conseguiu rodar o raspador local e deu certo.
+Desconfiamos que possa ser a questão do IP do servidor aonde o raspador é executado, de ser de fora do país.
+
+Gustavo rodou para Rondonópolis e o raspador funcionou.
+Testamos também para Juazeiro do Norte, mas este retornou a página da cloudflare que havíamos mencionado no outro encontro.
+
+O link que deu erro: https://juazeirodonorte.ce.gov.br/diariooficial.php?id=4336
+Que redireciona para: https://juazeirodonorte.ce.gov.br/arquivos_download.php?id=4336&pg=diariooficial
+
+aonde a cloudflare (via serviço "turnstile") identifica se o navegador é de um humano ou não.
+
+Tentamos contornar usando "playwrite" e "patchright", com sessões "headless" do chromium e do chome, mas não tivemos sucesso.
+
+</details>
+
+<details>
 <summary>2026-06-13</summary>
 
 **Presentes**
