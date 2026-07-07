@@ -48,6 +48,65 @@ Tentamos contornar usando "playwrite" e "patchright", com sessões "headless" do
 </details>
 
 <details>
+<summary>2026-07-01</summary>
+
+Alinhamento de Infraestrutura e Planejamento de Migração (OKBR)
+
+**Participantes**:
+Diego (voluntário OKBR), Haydée (Conselheira de Governança OKBR), Luti (Diretor Executivo OKBR) e Júnior (Opará)
+
+Pauta:
+
+- Alinhamento sobre a infraestrutura oferecida pelo CCSL (IME-USP) e migração do Querido Diário (QD).
+- Diagnóstico da stack atual na AWS e desafios técnicos enfrentados.
+- Definição do plano de migração, distribuição de serviços e próximos passos.
+
+**1. Infraestrutura CCSL (IME-USP) e Migração do Querido Diário (QD)**
+
+- **Oferta do CCSL:** O CCSL disponibilizou uma nuvem gerenciada com núcleo Kubernetes. A OKBR já possui credenciais ativas (usuário e namespaces). Também há viabilidade de provisionamento de uma Máquina Virtual (VM) dedicada nesta estrutura.
+- **Foco Inicial (Diego):** O objetivo atual era migrar o Querido Diário (QD) para o cluster do CCSL dentro do projeto Revoada (utilizando Kubernetes). O Banco de Dados também rodará dentro do Kubernetes.
+- **Armazenamento e Casos Especiais:**
+  - **OpenSearch:** Devido ao seu volume de armazenamento (~400 GB), ele será alocado em uma VM dedicada na infraestrutura do CCSL, em vez do Kubernetes.
+  - **Arquivos do S3:** Os arquivos armazenados no S3 (entre 3 e 4 TB) não serão migrados nesta etapa devido ao alto volume e ao baixo custo atual de manutenção na AWS.
+  - **Planejamento Futuro:** Avaliar a migração dos PDFs dos Diários Oficiais (DOs) para uma categoria de armazenamento frio e mais barata (como o AWS Glacier).
+  - **Demais Aplicações OKBR:** Diego ainda analisará o restante das aplicações. Contudo, a estimativa é que possam ser migradas (seja via Kubernetes ou VM), mantendo na AWS apenas o que for estritamente crítico.
+  - **Raspadores:** Os raspadores atualmente hospedados na Zyte não farão parte do escopo desta migração.
+
+**2. Migração de Domínio e Observabilidade**
+
+- **Migração de Domínio:** Planeja-se a transição para queridodiario.org.br. Observou-se que o certificado gratuito oferecido pelo Cloudflare cobre apenas até o segundo nível de subdomínio, o que deixa o subdomínio da API do QD temporariamente descoberto. Como solução paliativa e sem urgência, poderá ser feito um redirecionamento do domínio atual para o novo.
+- **Observabilidade:** Diego avaliará as ferramentas de monitoramento dentro do Revoada. A tendência é utilizar o plano gratuito do Grafana Cloud, ferramenta que já vem sendo usada pela equipe.
+
+**3. Otimização de Custos na AWS**
+Após mapear quais serviços permanecerão na AWS e definir o dimensionamento adequado das máquinas, pode-se avaliar a viabilidade de contratar uma reserva de instâncias de longo prazo. Esta modalidade pode gerar até 60% de economia se o pagamento for realizado integralmente e à vista (os descontos diminuem caso as condições de pagamento sejam parceladas ou flexibilizadas).
+
+**4. Desafios Técnicos na Stack Atual (Júnior)**
+Foram identificadas dificuldades técnicas e de desempenho nos dois serviços de maior criticidade rodando na AWS: o WordPress da Escola de Dados (ED) e o Moodle.
+- **Moodle:** Apresenta problemas decorrentes da ausência de uma imagem oficial para Docker, somados à limitação de hardware da máquina atual.
+Ajuste Técnico: Pontuou-se que é possível mitigar problemas de recursos configurando limites mínimos de memória por contêiner no Docker.
+
+**5. Encaminhamentos**
+- **Distribuição de Serviços na migração:**
+  - **Manter na AWS:** Vaultwarden, Sendy, Moodle (fora do Docker), Site da Escola de Dados e Cominutas
+  - **Migrar para CCSL / IME-USP:** Querido Diário (QD), Banco de Dados, OpenSearch (em VM dedicada), site OKBR e demais aplicações residuais da OKBR
+- **Cronograma de Execução e Próximos Passos:**
+  - Passo #0 (Prazo estimado: ~15 dias)
+    Responsável: Diego
+    Ação: Preparar a esteira de Integração e Entrega Contínuas (CI/CD) para o ambiente Revoada.
+  - Passo #1
+    Responsável: Júnior e Diego
+    Ação: Júnior iniciará a migração das demais aplicações (o restante que está na máquina atual) para o Revoada. Diego fornecerá as credenciais necessárias e dará suporte ao processo.
+  - Passo #2
+    Responsáveis: Júnior e Diego
+    Ações:
+      - Remover a aplicação Moodle do ambiente Docker.
+      - Diego apoiará Júnior na configuração do proxy reverso Traefik.
+      - Avaliar futuramente a real necessidade de manter a versão gratuita do Portainer.
+      - Plano B (se as configurações do Traefik não funcionarem): Adotar o Nginx para o gerenciamento de rotas.
+
+</details>
+
+<details>
 <summary>2026-06-13</summary>
 
 **Presentes**
