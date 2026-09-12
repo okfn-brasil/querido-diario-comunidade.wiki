@@ -9,16 +9,16 @@ Nesta wiki você encontra a documentação de algumas atividades de comunidade q
 
 Não se preocupe, a comunidade é muito receptiva, e há tarefas das atividades que não exigem conhecimento de programação. Então, entre em contato pelos meios de comunicação da atividade (geralmente o [Discord](https://go.ok.org.br/discord)), se apresente e acompanhe as atividades da comunidade! 
 
-## Reuniões de mantenedoras
+## Reuniões de pessoas mantenedoras
+
+### Atuais
+
+- **[2026](2026)**
+
+### Anteriores
 
 - **[Atas de reunião](Reuniões-de-mantenedoras)**
-
-## Atividades correntes
-
-- _Nenhuma atividade no momento_
-
-## Atividades anteriores
-
+- **[2025](2025)**
 - **[2024](2024)**
 - **[2023](2023)**
 
