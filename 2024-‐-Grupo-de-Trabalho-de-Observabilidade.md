@@ -60,7 +60,7 @@ Após as conversas iniciais, a rotina de conversas passa a ser principalmente qu
 
 
 <details>
-  <summary>18/12/2024 - Alinhamentos pós trilhas de mantenedoras</summary>
+  <summary>18/12/2024 - Ata da reunião de mantenedoras </summary>
 
 ### Ata da reunião de mantenedoras - 18/12/2024
 
@@ -134,7 +134,7 @@ Liberdades e regrinhas da equipe para a equipe e para a comunidade (terminar pau
 
 
 <details>
-  <summary>04/06/2024</summary>
+  <summary>04/06/2024 - GT de Observabilidade</summary>
 
 ### GT de Observabilidade - 04/06/2024
 
@@ -154,7 +154,7 @@ Continuação do [PR](https://github.com/okfn-brasil/querido-diario-api/pull/71)
 </details>
 
 <details>
-  <summary>21/05/2024</summary>
+  <summary>21/05/2024 - GT de Observabilidade</summary>
 
 ### GT de Observabilidade - 21/05/2024
 
@@ -174,7 +174,7 @@ Continuação do [PR](https://github.com/okfn-brasil/querido-diario-api/pull/71)
 </details>
 
 <details>
-  <summary>07/05/2024</summary>
+  <summary>07/05/2024 - GT de Observabilidade</summary>
 
 ### GT de Observabilidade - 07/05/2024
 
@@ -208,7 +208,7 @@ Próximo desafio: configurar Loki e Grafana.
 </details>
 
 <details>
-  <summary>23/04/2024</summary>
+  <summary>23/04/2024 - GT de Observabilidade</summary>
 
 ### GT de Observabilidade - 23/04/2024
 
@@ -238,7 +238,7 @@ Continuamos o [PR da configuração do OTel Collector para logs](https://github.
 </details>
 
 <details>
-  <summary>09/04/2024</summary>
+  <summary>09/04/2024 - GT de Observabilidade</summary>
 
 ### GT de Observabilidade - 09/04/2024
 
@@ -267,7 +267,7 @@ Pauta:
 </details>
 
 <details>
-  <summary>02/04/2024</summary>
+  <summary>02/04/2024 - GT de Observabilidade</summary>
 
 ### GT de Observabilidade - 02/04/2024
 
@@ -313,7 +313,7 @@ Pauta:
 </details>
 
 <details>
-  <summary>26/03/2024</summary>
+  <summary>26/03/2024 - GT de Observabilidade</summary>
 
 ### GT de Observabilidade - 26/03/2024
 
@@ -349,7 +349,7 @@ Pauta:
 </details>
 
 <details>
-  <summary>12/03/2024</summary>
+  <summary>12/03/2024 - GT de Observabilidade</summary>
 
 ### GT de Observabilidade - 12/03/2024
 
@@ -388,7 +388,7 @@ Pauta:
 </details>
 
 <details>
-  <summary>05/03/2024</summary>
+  <summary>05/03/2024 - GT de Observabilidade</summary>
 
 ### GT de Observabilidade - 05/03/2024
 
@@ -457,7 +457,7 @@ Pauta:
 </details>
 
 <details>
-  <summary>27/02/2024</summary>
+  <summary>27/02/2024 - GT de Observabilidade</summary>
 
 ### GT de observabilidade - 27/02/2024
 
